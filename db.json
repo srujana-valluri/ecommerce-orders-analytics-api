@@ -1,0 +1,165 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Laptop",
+      "price": 70000,
+      "category": "Electronics",
+      "stock": null
+    },
+    {
+      "id": 2,
+      "name": "Smartphone",
+      "price": 30000,
+      "category": "Electronics"
+    },
+    {
+      "id": 3,
+      "name": "Desk Chair",
+      "price": 5000,
+      "category": "Furniture"
+    },
+    {
+      "id": 4,
+      "name": "Bookcase",
+      "price": 8000,
+      "category": "Furniture"
+    },
+    {
+      "id": 5,
+      "name": "Headphones",
+      "price": 2000,
+      "category": "Electronics"
+    },
+    {
+      "id": 6,
+      "name": "Coffee Table",
+      "price": 6000,
+      "category": "Furniture"
+    },
+    {
+      "id": 7,
+      "name": "Monitor",
+      "price": 15000,
+      "category": "Electronics"
+    },
+    {
+      "id": 8,
+      "name": "Office Desk",
+      "price": 12000,
+      "category": "Furniture"
+    },
+    {
+      "id": 9,
+      "name": "Tablet",
+      "price": 25000,
+      "category": "Electronics"
+    },
+    {
+      "id": 10,
+      "name": "Bookshelf",
+      "price": 7000,
+      "category": "Furniture"
+    },
+    {
+      "id": 11,
+      "name": "Smartwatch",
+      "price": 10000,
+      "category": "Electronics"
+    },
+    {
+      "id": 12,
+      "name": "Dining Table",
+      "price": 20000,
+      "category": "Furniture"
+    },
+    {
+      "id": 13,
+      "name": "Wireless Mouse",
+      "price": 1500,
+      "category": "Electronics"
+    },
+    {
+      "id": 14,
+      "name": "Recliner Sofa",
+      "price": 25000,
+      "category": "Furniture"
+    },
+    {
+      "id": 15,
+      "name": "Bluetooth Speaker",
+      "price": 3500,
+      "category": "Electronics"
+    }
+  ],
+  "orders": [
+    {
+      "orderId": 101,
+      "productId": 1,
+      "quantity": 2,
+      "orderDate": "2024-01-15"
+    },
+    {
+      "orderId": 102,
+      "productId": 3,
+      "quantity": 1,
+      "orderDate": "2024-02-20"
+    },
+    {
+      "orderId": 103,
+      "productId": 5,
+      "quantity": 4,
+      "orderDate": "2024-03-05"
+    },
+    {
+      "orderId": 104,
+      "productId": 7,
+      "quantity": 1,
+      "orderDate": "2024-04-10"
+    },
+    {
+      "orderId": 105,
+      "productId": 10,
+      "quantity": 2,
+      "orderDate": "2024-05-22"
+    },
+    {
+      "orderId": 106,
+      "productId": 12,
+      "quantity": 1,
+      "orderDate": "2024-06-18"
+    },
+    {
+      "orderId": 107,
+      "productId": 15,
+      "quantity": 3,
+      "orderDate": "2024-07-30"
+    },
+    {
+      "orderId": 108,
+      "productId": 2,
+      "quantity": 1,
+      "orderDate": "2024-08-14"
+    },
+    {
+      "orderId": 109,
+      "productId": 4,
+      "quantity": 2,
+      "orderDate": "2024-09-09"
+    },
+    {
+      "orderId": 110,
+      "productId": 6,
+      "quantity": 1,
+      "orderDate": "2024-10-25"
+    },
+    {
+      "id": 11,
+      "productId": 1,
+      "quantity": 2,
+      "totalAmount": 140000,
+      "status": "placed",
+      "createdAt": "2026-01-18"
+    }
+  ]
+}
